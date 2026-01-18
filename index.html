@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple registration form</title>
+</head>
+
+<style>
+    body {
+        padding: 15px;
+        margin: 10px;
+        background-image: url(project-1.avif);
+        background-size: cover;
+        text-align: center;
+        margin-top: 180px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .head {
+        color: burlywood;
+    }
+
+    .stylebold {
+        font-weight: bold;
+        color: burlywood;
+    }
+
+    #nameerror {
+        font-size: 14px;
+        color: red;
+    }
+
+    #emailerror {
+        font-size: 14px;
+        color: red;
+    }
+
+    #passerror {
+        font-size: 14px;
+        color: red;
+    }
+
+    form {
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(50px);
+        border-radius: 15px;
+         padding-top: 30px;
+        padding-bottom: 30px;
+        padding-left: 15px;
+        padding-right: 15px;
+
+    }
+    
+</style>
+
+<body>
+
+    <form>
+        <h1 class="head"> Registration form </h1>
+        <!--name-->
+        <label class="stylebold">Name:</label>
+        <input id="name" type="text" placeholder="Enter your Name"><br>
+        <span id="nameerror"></span>
+        <br><br>
+        <!--email-->
+        <label class="stylebold">E-mail:</label>
+        <input id="email" type="text" placeholder="Enter your E-mail"><br>
+        <span id="emailerror"></span>
+        <br><br>
+
+        <!--password-->
+        <label class="stylebold">Password :</label>
+        <input id="password" type="password" placeholder="Enter your Password"><br>
+        <span id="passerror"></span>
+        <br>
+        <!--submit-->
+
+        <button type="button" id="btn" disabled>Register</button>
+
+    </form>
+
+
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
